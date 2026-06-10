@@ -115,9 +115,9 @@ export default function Home() {
       <header className="header">
         <div className="navbar">
           {/* Logo Brand */}
-          <div className="nav-brand" style={{ position: 'relative', height: '78px', width: '260px' }}>
+          <div className="nav-brand" style={{ position: 'relative', height: '60px', width: '142px' }}>
             <Image
-              src="/images/IMG_1319.png"
+              src="/images/logo_cropped.png"
               alt="Sangliwala Showroom Logo"
               fill
               style={{ objectFit: 'contain', objectPosition: 'left' }}
@@ -174,13 +174,27 @@ export default function Home() {
 
       {/* Hero Section */}
       <section className="hero-section" id="home">
+        <div className="hero-expanded-image" aria-hidden="true">
+          <div className="hero-expanded-image-frame">
+            <Image
+              src="/images/IMG_1307.jpg"
+              alt=""
+              fill
+              className="hero-expanded-img"
+              priority
+              sizes="(max-width: 1024px) 100vw, 74vw"
+            />
+            <div className="hero-expanded-image-tint"></div>
+          </div>
+        </div>
+
         <div className="container">
           <div className="hero-container">
             {/* Hero Left Content */}
             <div className="hero-content">
-              <div style={{ position: 'relative', height: '150px', width: '420px', marginBottom: '12px' }}>
+              <div style={{ position: 'relative', height: '135px', width: '320px', marginBottom: '12px' }}>
                 <Image
-                  src="/images/IMG_1319.png"
+                  src="/images/logo_cropped.png"
                   alt="Sangliwala Showroom Logo"
                   fill
                   style={{ objectFit: 'contain', objectPosition: 'left' }}
@@ -192,7 +206,21 @@ export default function Home() {
                 <span></span>
               </div>
 
-              <h2 className="hero-title">Tradition Woven in Style</h2>
+              <h2 className="hero-title" style={{ 
+                fontFamily: 'var(--font-logo)', 
+                fontSize: '52px', 
+                fontWeight: '900',
+                lineHeight: '1.2', 
+                marginBottom: '16px',
+                background: 'linear-gradient(135deg, #FFE0B2 0%, #D4AF37 50%, #9A6F0F 100%)',
+                WebkitBackgroundClip: 'text',
+                WebkitTextFillColor: 'transparent',
+                WebkitTextStroke: '1px #D4AF37',
+                display: 'inline-block'
+              }}>
+                लग्नाच्या बस्त्याचे माहेरघर..!
+              </h2>
+        
               <p className="hero-description">
                 Premium luxury silk sarees and ethnic wear crafted with timeless artistry for every milestone and celebration.
               </p>
@@ -202,20 +230,7 @@ export default function Home() {
               </a>
             </div>
 
-            {/* Hero Right Image */}
-            <div className="hero-image-wrapper">
-              <div className="hero-image-bg-glow"></div>
-              <div className="hero-image-container">
-                <Image
-                  src="/images/hero.png"
-                  alt="Elegant Indian Bridal Saree Model"
-                  fill
-                  style={{ objectFit: "cover", objectPosition: "center 15%" }}
-                  priority
-                  sizes="(max-width: 1024px) 100vw, 45vw"
-                />
-              </div>
-            </div>
+            <div className="hero-visual-space" aria-hidden="true"></div>
           </div>
         </div>
 
@@ -289,7 +304,7 @@ export default function Home() {
                 <span className="promo-label">New Collection</span>
                 <h2 className="promo-title">Celebrate in Sangliwala Style</h2>
                 <p className="promo-desc">
-                  Explore our latest collection of heritage sarees, meticulously handwoven for weddings, festivals, and life's most unforgettable moments.
+                  Explore our latest collection of heritage sarees, meticulously handwoven for weddings, festivals, and life&apos;s most unforgettable moments.
                 </p>
                 <a href="#sarees" className="btn btn-primary">
                   Explore Collection <ArrowRight />
@@ -312,15 +327,53 @@ export default function Home() {
       {/* Brand Story Section */}
       <section className="story-section" id="about-us">
         <div className="container">
+          <div className="section-header">
+            <span className="section-eyebrow">Our Story</span>
+            <h2 className="section-title">Rooted in Tradition, Designed for Today</h2>
+            <div className="section-title-divider">
+              <span></span>
+            </div>
+            <p className="story-intro">
+              Established in 1990, Sangliwala Showroom has proudly served more than a million customers across generations. We are a celebration of heritage, legacy, and craftsmanship — combining age-old weaving secrets with contemporary style.
+            </p>
+          </div>
+
+          <div className="story-stats-grid">
+            <div className="story-stat">
+              <div className="story-stat-number">1990</div>
+              <div className="story-stat-divider"></div>
+              <div className="story-stat-label">Established</div>
+              <div className="story-stat-desc">Over three decades of weaving tradition in Akola</div>
+            </div>
+            <div className="story-stat">
+              <div className="story-stat-number">1M<span className="story-stat-plus">+</span></div>
+              <div className="story-stat-divider"></div>
+              <div className="story-stat-label">Happy Customers</div>
+              <div className="story-stat-desc">Trust built one saree, one family at a time</div>
+            </div>
+            <div className="story-stat">
+              <div className="story-stat-number">35<span className="story-stat-plus">+</span></div>
+              <div className="story-stat-divider"></div>
+              <div className="story-stat-label">Years of Craft</div>
+              <div className="story-stat-desc">Master weavers preserving heritage techniques</div>
+            </div>
+            <div className="story-stat">
+              <div className="story-stat-number">500<span className="story-stat-plus">+</span></div>
+              <div className="story-stat-divider"></div>
+              <div className="story-stat-label">Unique Designs</div>
+              <div className="story-stat-desc">Curated collections for every occasion</div>
+            </div>
+          </div>
+
           <div className="story-banner">
             <div className="story-inner">
               <div className="story-content">
-                <h2 className="story-title">Rooted in Tradition, Designed for Today</h2>
+                <h3 className="story-banner-title">A Legacy Woven Through Generations</h3>
                 <p className="story-text">
-                  Established in 1990, Sangliwala Showroom has proudly served more than 1 million customers. We are a celebration of our heritage, legacy, and craftsmanship, combining age-old weaving secrets with contemporary style so you look and feel beautifully distinct.
+                  Every thread at Sangliwala carries a story. From the looms of master weavers to the wardrobe of our customers, our journey has been guided by a single promise — to bring you heritage clothing that feels distinctively yours.
                 </p>
                 <button className="btn btn-light-outline">
-                  Join Our Story <ArrowRight />
+                  Visit Our Showroom <ArrowRight />
                 </button>
               </div>
               <div className="story-image-wrapper">
@@ -343,10 +396,10 @@ export default function Home() {
           <div className="footer-grid">
             {/* Column 1: Brand Info */}
             <div className="footer-col" style={{ gridColumn: 'span 2' }}>
-              <div style={{ backgroundColor: 'var(--color-cream)', padding: '12px 20px', borderRadius: '8px', border: '1px solid var(--color-gold)', display: 'inline-block', width: 'fit-content' }}>
-                <div style={{ position: 'relative', height: '60px', width: '200px' }}>
+              <div style={{ backgroundColor: 'var(--color-cream)', padding: '10px 16px', borderRadius: '8px', border: '1px solid var(--color-gold)', display: 'inline-block', width: 'fit-content' }}>
+                <div style={{ position: 'relative', height: '50px', width: '120px' }}>
                   <Image
-                    src="/images/IMG_1319.png"
+                    src="/images/IMG_1288.jpg"
                     alt="Sangliwala Showroom Logo"
                     fill
                     style={{ objectFit: 'contain' }}
